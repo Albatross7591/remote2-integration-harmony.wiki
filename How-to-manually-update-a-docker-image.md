@@ -1,4 +1,6 @@
-Updating a docker container manually:
+For automatically updating I use [containrrr/watchtower](https://registry.hub.docker.com/r/containrrr/watchtower/)
+
+Manually updating a docker container can be done with the following procedure
 
 ### Step 1 stop container
 
