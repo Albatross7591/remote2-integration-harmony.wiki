@@ -3,6 +3,12 @@
 Installation docker container:
 I have a Synology NAS, so I will describe the installation on a Synology. Hopefully this will also detailed enough for users with other devices.
 
+The docker container runs rootless (for volume mapping use a folder which is accessible for the group 'users' USER_ID 1000). The network binding for the container needs to be the host (not bridged). The container needs two environment variables: SERVICE_IP (IP of the host to bind the webservice) and SERVICE_PORT (port to be used by the binding).
+
+A volume mapping (/app/config) is needed to store the settings file outside of the container. (The group 'users' (USER_UID 1000) must have write access to this volume!)
+
+## Detail steps (with screenshots) to setup:
+
 ### Step 1 Create a folder
  
 Create a folder to store config settings and apply security settings (make group 'users' owner of the folder)
