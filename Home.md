@@ -6,6 +6,10 @@ Pages:
 
 [Install Logitech Harmony Hub integration](https://github.com/Albatross7591/remote2-integration-harmony/wiki/Install-Logitech-Harmony-Hub-integration-on-Remote-2)
 
+[Manual installation on Remote 2](https://github.com/Albatross7591/remote2-integration-harmony/wiki/Manual-installation-on-Remote-2)
+
+
+
 
 
 
