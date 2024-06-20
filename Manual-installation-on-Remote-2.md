@@ -20,7 +20,7 @@ REMOTE_PIN: pincode of the Remote 2
 
 ### Step 4 Start integration setup
 
-After starting the docker container the Harmony Hub integration button should appear. Click on it to start the setup. And continu with [step 4](https://github.com/Albatross7591/remote2-integration-harmony/wiki/Install-Logitech-Harmony-Hub-integration-on-Remote-2#step-4-select-or-enter-hubs)
+After starting the docker container the Harmony Hub integration button should appear. Click on it to start the setup. And continu with [step 4](https://github.com/Albatross7591/remote2-integration-harmony/wiki/Install-Logitech-Harmony-Hub-integration-on-Remote-2#step-4-select-or-enter-hubs) of the installation.
 
 ![setup](https://github.com/Albatross7591/remote2-integration-harmony/blob/main/images/setup_manual.png)
 
