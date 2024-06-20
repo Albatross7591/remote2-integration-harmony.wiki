@@ -2,7 +2,10 @@
 
 Installation docker container:
 I have a Synology NAS, so I will describe the installation on a Synology. Hopefully this will also detailed enough for users with other devices.
-[Select properties of the folder](../images/step 1 folder.png)
+
+![Select properties](https://github.com/Albatross7591/remote2-integration-harmony/blob/main/images/step%201%20folder.png)
+
+
 Step 1 Create a folder to store config settings and app
 
 Step 2 install Container manager on NAS
