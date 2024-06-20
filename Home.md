@@ -4,3 +4,8 @@ Pages:
 
 [How to manually update docker image](https://github.com/Albatross7591/remote2-integration-harmony/wiki/How-to-manually-update-a-docker-image)
 
+[Install Logitech Harmony Hub integration](https://github.com/Albatross7591/remote2-integration-harmony/wiki/Install-Logitech-Harmony-Hub-integration-on-Remote-2)
+
+
+
+
