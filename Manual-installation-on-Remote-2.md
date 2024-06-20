@@ -6,9 +6,21 @@ If Remote 2 doesn't discover the Harmony integration. You can enter do manual in
 
 ### Step 2 Add environment variables
 
+Add two environment variables to the docker settings:
+
+REMOTE_IP: IP address of the Remote 2
+
+REMOTE_PIN: pincode of the Remote 2
+
+![setup](https://github.com/Albatross7591/remote2-integration-harmony/blob/main/images/setup_manual_installation.png)
+
 ### Step 3 Start docker container 
 
 ![start](https://github.com/Albatross7591/remote2-integration-harmony/blob/main/images/step_13_start_container.png)
 
 ### Step 4 Start integration setup
+
+After starting the docker container the Harmony Hub integration button should appear. Click on it to start the setup.
+
+![setup](https://github.com/Albatross7591/remote2-integration-harmony/blob/main/images/setup_manual.png)
 
