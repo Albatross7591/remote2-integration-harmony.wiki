@@ -2,10 +2,13 @@ If Remote 2 doesn't discover the Harmony integration. You can enter do manual in
 
 ### Step 1 Stop docker container
 
-![Stop](https://github.com/Albatross7591/remote2-integration-harmony/blob/main/images/setup_step0_start.png)
+![stop](https://github.com/Albatross7591/remote2-integration-harmony/blob/main/images/step_10_stop_container.png)
 
 ### Step 2 Add environment variables
 
 ### Step 3 Start docker container 
 
+![start](https://github.com/Albatross7591/remote2-integration-harmony/blob/main/images/step_13_start_container.png)
+
 ### Step 4 Start integration setup
+
