@@ -49,7 +49,7 @@ IP address is the IP of the host, port is a free port.
 
 ![IP settings service](https://github.com/Albatross7591/remote2-integration-harmony/blob/main/images/step_8_config_service.png)
 
-### Step 8 config network settings:
+### Step 8 config network settings
  
 _(still under advanced settings)_
 
